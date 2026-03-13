@@ -27,18 +27,4 @@ Then launch PyHub:
 
 ## Windows
 
-### Quick One-Liner (PowerShell):
-`iwr https://raw.githubusercontent.com/SebCodesHere/PyHub/main/Install.bat -OutFile Install.bat; .\Install.bat`
-
-### Manual Install:
-
-Download the installer:
-`iwr https://raw.githubusercontent.com/SebCodesHere/PyHub/main/Install.bat -OutFile Install.bat`
-
-Run it:
-`.\Install.bat`
-
-Open a new terminal and run:
-`pyhub`
-
-PyHub will now launch and be available globally in your terminal.
+Just download and run the exe i aint gonna make it a command. Too bad windows users.
