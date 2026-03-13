@@ -73,20 +73,24 @@ Measures your internet connection speed.
 
 Displays:
 
+• Ping
 • Download speed
 • Upload speed
-• Ping
+
+Includes progress bars for ping, download, and upload so you can see the test progress live.
 
 Example output:
-
 ```
+Ping:      [█████████████████████████] ✓
+Download:  [█████████████████████████] ✓
+Upload:    [█████████████████████████] ✓
+
+Ping: 12 ms
 Download: 94.23 Mbps
 Upload: 18.44 Mbps
-Ping: 12 ms
-```
 
 ---
-
+```
 # Local Port Scanner
 
 Scans a host for open or closed ports.
@@ -118,4 +122,23 @@ Cleaning temp files in: /tmp
 Deleted files: 12
 ```
 
+# Ping Tool
+
+Checks latency to a host or IP.
+
+Example:
+```
+Enter host/IP: google.com
+Pinging google.com...
+```
+Output example:
+```
+Reply from 172.217.16.206: time=12ms
+Reply from 172.217.16.206: time=11ms
+Reply from 172.217.16.206: time=13ms
+Reply from 172.217.16.206: time=12ms
+
+Ping complete!
+Average: 12 ms
+```
 Only files the user has permission to remove will be deleted.
