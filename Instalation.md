@@ -24,7 +24,3 @@ After installation, restart your terminal or run:
 Then launch PyHub:
 
 `pyhub`
-
-## Windows
-
-Just download and run the exe i aint gonna make it a command. Too bad windows users.
