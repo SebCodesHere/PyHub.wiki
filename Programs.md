@@ -141,4 +141,18 @@ Reply from 172.217.16.206: time=12ms
 Ping complete!
 Average: 12 ms
 ```
-Only files the user has permission to remove will be deleted.
+# Random Number Generaor
+
+Generates x many y long numbers
+
+Example:
+```
+How many digits should the number have? 6
+How many times to print? 3
+```
+Output example:
+```
+63819
+82941
+02749
+```
