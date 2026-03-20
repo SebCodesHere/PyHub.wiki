@@ -24,3 +24,18 @@ After installation, restart your terminal or run:
 Then launch PyHub:
 
 `pyhub`
+
+
+## Windows
+
+### Manual Install:
+
+Download the installer.
+
+Run it.
+
+After installation, restart your terminal.
+
+Open CMD
+
+Run `pyhub`
